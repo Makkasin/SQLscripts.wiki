@@ -1,3 +1,2 @@
 * Service data scripts
 
-[[https://github.com/Makkasin/SQLscripts/wiki/Arh_and_clear-bak-files][Arh_and_clear bak files]]
